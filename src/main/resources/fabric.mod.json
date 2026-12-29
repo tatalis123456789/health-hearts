@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "hearts",
+  "version": "1.0.0",
+  "name": "Hearts",
+  "environment": "client",
+  "entrypoints": { "client": ["nl.hearts.Hearts"] },
+  "mixins": ["hearts.mixins.json"],
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.0", "fabric-api": "*" }
+}
